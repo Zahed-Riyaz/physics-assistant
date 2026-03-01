@@ -1,4 +1,4 @@
-# Physics Research Assistant — RAG Agent
+# Research Assistant — RAG Agent
 
 A local, research-grade Physics RAG agent. Reads arXiv papers and PDFs, retrieves equation-aware chunks via FAISS, and reasons with a local Ollama LLM.
 
